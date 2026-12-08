@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "ime": "Filip",
+    "prezime": "Horvat",
+    "godine_staža": 5,
+    "pozicija": "programer"
+  },
+  {
+    "id": 2,
+    "ime": "Michele",
+    "prezime": "Kovač",
+    "godine_staža": 10,
+    "pozicija": "voditelj"
+  },
+  {
+    "id": 3,
+    "ime": "Ivan",
+    "prezime": "Perić",
+    "godine_staža": 2,
+    "pozicija": "dizajner"
+  },
+  {
+    "id": 4,
+    "ime": "Petra",
+    "prezime": "Novak",
+    "godine_staža": 15,
+    "pozicija": "direktor"
+  },
+  {
+    "id": 5,
+    "ime": "Luka",
+    "prezime": "Marić",
+    "godine_staža": 7,
+    "pozicija": "programer"
+  },
+  {
+    "id": 6,
+    "ime": "Nikola",
+    "prezime": "Jurić",
+    "godine_staža": 4,
+    "pozicija": "programer"
+  },
+  {
+    "id": 7,
+    "ime": "Nikola",
+    "prezime": "Jurić",
+    "godine_staža": 4,
+    "pozicija": "programer"
+  },
+  {
+    "id": 8,
+    "ime": "Ivan",
+    "prezime": "Horvat",
+    "godine_staža": 5,
+    "pozicija": "programer"
+  },
+  {
+    "id": 9,
+    "ime": "Ivan",
+    "prezime": "Horvat",
+    "godine_staža": 5,
+    "pozicija": "programer"
+  },
+  {
+    "id": 10,
+    "ime": "Ivan",
+    "prezime": "Horvat",
+    "godine_staža": 5,
+    "pozicija": "programer"
+  }
+]
